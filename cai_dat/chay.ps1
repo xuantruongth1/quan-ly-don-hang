@@ -32,6 +32,19 @@ try {
         Write-Host 'Web dang chay. Su dung cua so CHAY_WEB da mo.'
         exit 0
     }
+    # Give legacy MariaDB tools an ASCII path even if the project path is Vietnamese.
+    foreach($letter in @('Z','Y','X','W','V','U','T','S','R','Q','P')){
+        $candidate=$letter+':'
+        if(!(Test-Path ($candidate+'\')) -and !(Get-PSDrive -Name $letter -ErrorAction SilentlyContinue)){
+            & subst.exe $candidate $root
+            if($LASTEXITCODE -eq 0){$mappedDrive=$candidate; break}
+        }
+    }
+    if(!$mappedDrive){throw 'Can mot ky tu o dia trong P..Z de tao duong dan tam.'}
+    $root=$mappedDrive+'\'
+    $run=Join-Path $root 'du_lieu_chay'
+    $setup=Join-Path $root 'cai_dat'
+    Set-Location -LiteralPath $root
     $archive=Join-Path $root 'bo_chay.zip'
     if(!(Test-Path "$root/bo_chay/php/php.exe")){
         Write-Host 'Dang giai nen bo chay (chi lan dau)...'
@@ -103,7 +116,7 @@ innodb_buffer_pool_size=32M
     if($webProcess -and !$webProcess.HasExited){Stop-Process -Id $webProcess.Id -ErrorAction SilentlyContinue}
     if($dbProcess -and !$dbProcess.HasExited){
         & "$mysql/bin/mysqladmin.exe" --no-defaults --protocol=tcp --host=127.0.0.1 "--port=$dbPort" --user=root shutdown *> "$run/tat_mysql.log"
-        if(!$dbProcess.WaitForExit(20000)){Write-Host 'MariaDB chua tat xong; khong di chuyen thu muc luc nay.'}
+        if(!$dbProcess.WaitForExit(20000)){$releaseDrive=$false;Write-Host 'MariaDB chua tat xong; khong di chuyen thu muc luc nay.'}
     }
     if($lock){$lock.Dispose()}
     if($mappedDrive -and $releaseDrive){Set-Location -LiteralPath ([IO.Path]::GetTempPath()); & subst.exe $mappedDrive /D}
