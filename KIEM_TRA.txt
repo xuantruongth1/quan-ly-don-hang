@@ -1,0 +1,23 @@
+KẾT QUẢ KIỂM TRA BỘ ĐI THI — 14/12/2026
+- PHP: kiểm tra cú pháp toàn bộ file đạt.
+- Đối chiếu số dòng toàn bộ PHP hiện có với BTL gốc: không đổi.
+- Sửa một giá trị trên cùng dòng trong giao_dien/don_hang.php:
+  trường ẩn page của bộ lọc từ khoảng trắng thành orders.
+- Font Noto Serif lưu trong public/fonts, hỗ trợ tiếng Việt, không tải Internet.
+- Runtime PHP 8.2.12 / MariaDB 10.4.32 tự chứa DLL cần thiết.
+- Đã thử từ bản git clone mới, không dùng runtime đã giải nén sẵn.
+- Đã thử đường dẫn có dấu và khoảng trắng; SUBST tạo đường dẫn ASCII tạm.
+- Đã thử khởi động lần đầu và lần tiếp theo.
+- Đã thử với PATH chỉ gồm Windows, không phụ thuộc PATH XAMPP.
+- Đã kiểm tra dữ liệu: 6 bảng, 40 sách, 30 đơn, tiếng Việt lưu/đọc đúng.
+- Đã kiểm tra tạo/sửa, chặn lưu lặp, phiên bản cũ, xác nhận trừ kho,
+  hủy hoàn kho, chặn sửa đơn kết thúc, chặn thu COD trước giao và thu lặp.
+- Đã kiểm tra các trang quản trị, form sửa và bản in, báo cáo CSV.
+- Đã kiểm tra đăng nhập admin/nhanvien/khach, phân quyền,
+  khách thêm giỏ, đặt hàng, hủy đơn của mình, chặn xem đơn người khác.
+- Dữ liệu chạy, cấu hình thật và log không nằm trong commit/gói phát hành.
+- Chưa kiểm tra trực tiếp trên máy trường; không cam kết vượt chính sách chặn
+  EXE/CMD/PowerShell của máy trường. Yêu cầu Windows 10/11 x64 và ổ ghi được.
+- Không đổi code xử lý luồng sửa/tạo/hủy/xuất báo cáo đã học.
+- Chưa push/deploy đợt này. Mã nguồn dùng để học nên giữ đọc được,
+  không áp dụng làm rối/bytecode; không có tích hợp thanh toán thật.
