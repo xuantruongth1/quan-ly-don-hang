@@ -53,4 +53,10 @@ $body=@{csrf=(Token $shop.Content 'csrf');action='them_gio';product_id='1';quant
 $res=Invoke-WebRequest -UseBasicParsing -WebSession $customer -Uri ($Url+'?page=cua_hang') -Method Post -Body $body
 $cart=GetPage $customer 'page=gio_hang'
 Check ($cart.Content -match 'name="form_token"') 'them vao gio'
+$body=@{csrf=(Token $cart.Content 'csrf');action='dat_hang';form_token=(Token $cart.Content 'form_token');recipient_name='Đặng Ánh';recipient_phone='0900000001';shipping_address='Hà Nội';delivery_method='delivery';note='Kiểm tra luồng đặt hàng'}
+$done=Invoke-WebRequest -UseBasicParsing -WebSession $customer -Uri ($Url+'?page=gio_hang') -Method Post -Body $body
+Check ($done.Content -match 'Đặt hàng thành công') 'khach dat hang'
+$cancel=@{csrf=(Token $done.Content 'csrf');action='huy_don_khach';id=(Token $done.Content 'id');version=(Token $done.Content 'version')}
+$done=Invoke-WebRequest -UseBasicParsing -WebSession $customer -Uri ($Url+'?page=don_khach&id='+$cancel.id) -Method Post -Body $cancel
+Check ($done.Content -match 'Đã hủy đơn hàng') 'khach huy don cua minh'
 Write-Host 'HTTP CHECKS PASSED'
