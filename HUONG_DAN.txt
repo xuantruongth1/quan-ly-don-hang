@@ -1,0 +1,35 @@
+BỘ ĐI THI — QUẢN LÝ ĐƠN HÀNG NHÀ SÁCH
+1. Máy Windows 10/11 64-bit, PowerShell 5.1 trở lên (có sẵn trên Windows).
+2. Clone repo hoặc tải ZIP GitHub rồi GIẢI NÉN ra thư mục được phép ghi.
+3. Nhấp đúp CHAY_WEB.cmd. Đợi lần đầu tạo cơ sở dữ liệu và tự mở trình duyệt.
+4. Đăng nhập: admin / 123; nhanvien / 123; khach / 123.
+5. Giữ cửa sổ chạy mở trong lúc demo. Bấm Enter trong cửa sổ đó để dừng an toàn.
+
+Không cần Apache, XAMPP, MySQL cài sẵn, Internet hay quyền quản trị để chạy.
+Không bấm chạy ngay bên trong file ZIP; tránh thư mục chỉ đọc.
+Cổng được tự chọn để tránh trùng ứng dụng khác. Dùng địa chỉ hiện trong cửa sổ.
+Nếu trình duyệt không tự mở, chép địa chỉ từ cửa sổ hoặc du_lieu_chay/dia_chi.txt.
+Nếu gặp lỗi, cửa sổ giữ thông báo và log ở du_lieu_chay; không tự xóa dữ liệu.
+Máy trường phải cho phép chạy EXE/CMD/PowerShell. Nếu nhà trường chặn ứng dụng
+hoặc dùng macOS/Linux thì bộ Windows này không chạy được.
+
+Lần đầu: tự tạo 6 bảng, 40 sách, 30 đơn trong 7 ngày gần nhất.
+Tên khách, điện thoại 09000000xx và địa chỉ/email example.com là dữ liệu giả lập.
+Các lần sau giữ nguyên dữ liệu đã thao tác. Đừng xóa du_lieu_chay khi đang demo.
+Sau khi tắt, có thể chép CẢ thư mục (gồm du_lieu_chay) để giữ dữ liệu.
+Không có chức năng thanh toán thật/kết nối hãng vận chuyển thật.
+Các tài khoản mật khẩu 123 chỉ phục vụ bài thi ở localhost.
+
+Cấu trúc:
+- CHAY_WEB.cmd: file cần mở.
+- cai_dat/chay.ps1: giải nén, kiểm tra bộ chạy, bật CSDL/PHP, mở trình duyệt, tắt an toàn.
+- bo_chay.zip: PHP/MariaDB portable có thư viện runtime đi kèm; phải tải đầy đủ.
+- public/, giao_dien/, xu_ly/, các PHP gốc: code bài tập.
+- co_so_du_lieu.sql: cấu trúc 6 bảng.
+- cai_dat/chuan_bi.php: tạo dữ liệu mẫu một lần.
+- public/fonts/: font Noto Serif hỗ trợ tiếng Việt, có giấy phép OFL.
+- du_lieu_chay/: tự sinh, không đưa lên GitHub.
+- cau_hinh.php thật không nằm trong bộ; bộ chạy truyền cấu hình qua biến môi trường.
+
+Gói này là mã nguồn bài tập để học và chấm thi, không làm rối/bytecode PHP.
+Chưa tự upload GitHub ở đợt này. Thử bộ này trên máy trường trước giờ thi nếu có thể.

@@ -1,0 +1,318 @@
+[
+  {
+    "file": "bo_chay/mysql/COPYING",
+    "sha256": "240A15A1D0F34D3ABCA462CDB7E5FB89470967563F16B0E71169E51C1E74CF2B"
+  },
+  {
+    "file": "bo_chay/mysql/THIRDPARTY",
+    "sha256": "76D7C45AE8F0340EEC72BBF0E4EC95C9011245EBCCA0A156E06B88C6EFADD2F0"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-console-l1-1-0.dll",
+    "sha256": "03FFDB036329A25BEACF905D62611A13E3DFDDA6CBD2D13AF830258E8CF40EC0"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-console-l1-2-0.dll",
+    "sha256": "449631A3F5FADEF72ACC2C2F84765208D0CA014EC1FE93FB9AD805EEC1D40EAE"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-datetime-l1-1-0.dll",
+    "sha256": "D718E1B6C352112C2F8E36B4BA5ED28E6179257FD2FE944C4A0D404B5C15B5AE"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-debug-l1-1-0.dll",
+    "sha256": "F65B1B3EA2767F98F0C29118E85B06F4E61654BEC34B60B3ABB593B24EC29AF4"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-errorhandling-l1-1-0.dll",
+    "sha256": "A83AF0F79ABB5E5C818C6F38A38DA80E531081F3255CB006ED4C29635CC0B9CE"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-fibers-l1-1-0.dll",
+    "sha256": "9057131F628E547C14754D545140AD6544E64606358104DA50841E9A1B03F442"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-file-l1-1-0.dll",
+    "sha256": "99ED148FFBB35829480412DC64DA6AD24DFABE2F9A0EFF9BA1493455D7127677"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-file-l1-2-0.dll",
+    "sha256": "D56EAE93C55ABDC8EB77D132777049634E28A9B59FD4B2101D51351546B984D1"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-file-l2-1-0.dll",
+    "sha256": "9F496E181B1C862C7A7D03C09D9B0A5361535C98ACBB1A9D50A27BCFB0A2BCC5"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-handle-l1-1-0.dll",
+    "sha256": "5E48C99DD6318B017686BDE507CDCB9D6ECF25F4F78F345845B865E443F1EE66"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-heap-l1-1-0.dll",
+    "sha256": "6070FFB5E20ED032D460D323DF981D369FA68045FAB130FD100803A00AB88C23"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-interlocked-l1-1-0.dll",
+    "sha256": "4EA02B683513A157E21824B1C1E9EBB782D22F14209B67961F97B1F79673D3ED"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-libraryloader-l1-1-0.dll",
+    "sha256": "6FC551CFBCAA0F90ED24DD09FA117E9FB3B6755A3FC0251D33CA64862A9A3414"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-localization-l1-2-0.dll",
+    "sha256": "245D48BFCE5CF6E9C5093E995D6AB5988E2401D32530FD6863BD5F8FD688D780"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-memory-l1-1-0.dll",
+    "sha256": "4A244EEA4596EBDE0F9094CC6DFEEB5ABB3C4385225BB0630EF55A431FE1C4F2"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-namedpipe-l1-1-0.dll",
+    "sha256": "5662035361E37F6C5E4A5A19DE134DF2EC20BD4C0F1BE803203B37C95EE61265"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-processenvironment-l1-1-0.dll",
+    "sha256": "2C9A8F8D47B49D04A82E8E689AE9F6552482B1861EB8398F3733E97327191C2A"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-processthreads-l1-1-0.dll",
+    "sha256": "363825ADB27D5A5BD249FE58460A977077F823E50DAC7509E124FCBAC1512128"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-processthreads-l1-1-1.dll",
+    "sha256": "53AFAC76A7124A132A7C11261F3B6BA8D6A5466E7E8F683C8D12AC370B7D6B62"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-profile-l1-1-0.dll",
+    "sha256": "982FCC32D7614CB921CC5203970E3997A33B31AA1D91F14DB5DB25A582DCC3AF"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-rtlsupport-l1-1-0.dll",
+    "sha256": "890DBB72C4C35266BD658C663C1242CFA3B50CF51E2873E986B7AB2E055AF4A4"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-string-l1-1-0.dll",
+    "sha256": "90BA9DA43D6705D76905E630505BD1FD097D1899C9BCA3241AD0DE5AB08EE366"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-synch-l1-1-0.dll",
+    "sha256": "FB4B382E2DFA80B3427A98C51D3270B1E80B5C2A10FDAE1A72B7C464E57FC6A7"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-synch-l1-2-0.dll",
+    "sha256": "0CED53F1AC2ADC9525047D2C2A7592300DC48A5F52AD8B740CE22E3F3AAD85FF"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-sysinfo-l1-1-0.dll",
+    "sha256": "F353BFE02E30F4FD5CDC89BD7F44703257F229A09F0D815D7794DF902F67D1A1"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-timezone-l1-1-0.dll",
+    "sha256": "91DECDDC6E80D742755A1F65261D10C3C0D059AAEA6389BB2DA6FD3AA7EC5289"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-core-util-l1-1-0.dll",
+    "sha256": "8875816A3809753C04ACD961244608E9A47127523C1D5E50CDDBD83A4627821C"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-conio-l1-1-0.dll",
+    "sha256": "2C557F6A21DB6C99AF6184637B5EFB57E44B40FAE892230A43E96AB05AB27D40"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-convert-l1-1-0.dll",
+    "sha256": "44EBDE7F2681C0B8518E55CA242261B24F326994F089A4EF6C060F8DDA04D62D"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-environment-l1-1-0.dll",
+    "sha256": "0E195A8D013A329A06DF877A4569A3EC772F112AD29295F086C6D3E53F322FB5"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-filesystem-l1-1-0.dll",
+    "sha256": "58D9A9B2442C10140DB98BA705E8C7B7B9AC5A2C030D3286A66DEBF63B615C1B"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-heap-l1-1-0.dll",
+    "sha256": "1EDF013E890072987B8957B77BAECC37140BC01581E5DE6B020AE454BB57F8BF"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-locale-l1-1-0.dll",
+    "sha256": "2E23B53441BA6B0779B222C120D44EB9A156D55CC3648F76216017EF06F9A16F"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-math-l1-1-0.dll",
+    "sha256": "E6E839C6D205F91ADAA3D980F843BAB3131B8A25E06D152D0F70A6E98FBE0FB0"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-multibyte-l1-1-0.dll",
+    "sha256": "D9388848EBFE27138998518332BB507E5DBEB1D8851E9ED0300F15E14B6958C2"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-private-l1-1-0.dll",
+    "sha256": "66F910721F4477EA238603E5C14C858D1E26FC2CEAAB3B48294CAC069790202C"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-process-l1-1-0.dll",
+    "sha256": "B33A762F0EB072033044E7EE89505B695F357C958D4107CE6F1C4D68F88D3277"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-runtime-l1-1-0.dll",
+    "sha256": "D3641BBAEAA5A7E7D4EE0EE0EC64CCEE0327CFBA3D10B89094144EB70A0867A9"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-stdio-l1-1-0.dll",
+    "sha256": "EB7851E182A4675BB34633869938FF3579779A92A6C094194EFBC970F3765DCC"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-string-l1-1-0.dll",
+    "sha256": "08D811FF57EFE50D9F365C76EC29E095474E0679E06BB4D0D4D0134B0120B40D"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-time-l1-1-0.dll",
+    "sha256": "9C5880C395B4E7DB4B8D6DE49C75909ABDAEEEF0B041C1703C7339B05D7D2866"
+  },
+  {
+    "file": "bo_chay/mysql/bin/api-ms-win-crt-utility-l1-1-0.dll",
+    "sha256": "7D3D88332D4744C9B6BE81E2BA8D42CED7657CE7879A26F5B8A8D3BB2331ADA0"
+  },
+  {
+    "file": "bo_chay/mysql/bin/concrt140.dll",
+    "sha256": "DE1D1BF38090094B702833DDF3A68EE1F5D4AE20CA57F5392FABCF4C49C5B807"
+  },
+  {
+    "file": "bo_chay/mysql/bin/msvcp140_1.dll",
+    "sha256": "A3A1199DE32BBBC8318EC33E2E1CE556247D012851E4B367FE853A51E74CE4EE"
+  },
+  {
+    "file": "bo_chay/mysql/bin/msvcp140_2.dll",
+    "sha256": "63F1A20CB17EC5E0CA4EBEA870B68740F24E063E28B235C3C8B58A3D8F57A9C4"
+  },
+  {
+    "file": "bo_chay/mysql/bin/msvcp140_atomic_wait.dll",
+    "sha256": "7E02EFE075B7DD385992F621FDE34728EF7C2D4CF090B127B093D0835345F8FE"
+  },
+  {
+    "file": "bo_chay/mysql/bin/msvcp140_codecvt_ids.dll",
+    "sha256": "3BD90DB2F147899C65FE279F3E44AC48F5598CD0C23A09C0410BE072A4C96070"
+  },
+  {
+    "file": "bo_chay/mysql/bin/msvcp140.dll",
+    "sha256": "74892D9B4028C05DEBAF0B9B5D9DC6D22F7956FA7D7EEE00C681318C26792823"
+  },
+  {
+    "file": "bo_chay/mysql/bin/mysql_install_db.exe",
+    "sha256": "A9803F4C837A78668EE5A8079903480FA55291CE0FC4FE76C6134D6CA3DCDB55"
+  },
+  {
+    "file": "bo_chay/mysql/bin/mysqladmin.exe",
+    "sha256": "5D28FB1F6FAAF93604F1A46FB5D1133832EF94E90CC9D227ACFF7ADD12DEAA7C"
+  },
+  {
+    "file": "bo_chay/mysql/bin/mysqld.exe",
+    "sha256": "EE6380DB7277E0A4EBE0FF255EDD846EB3B4EE604804CF5DB3BDDE1BE44B7E8A"
+  },
+  {
+    "file": "bo_chay/mysql/bin/ucrtbase.dll",
+    "sha256": "A73BD7D75F368AB2FE949DCDDBB25CD5D5975FF9091761A01B98F5E26DE543EE"
+  },
+  {
+    "file": "bo_chay/mysql/bin/vcruntime140_1.dll",
+    "sha256": "DA5D3440DD53261BFFEC0F9163A46EB12E46B2A4E1BD72DD1B62C6BCA9CCA280"
+  },
+  {
+    "file": "bo_chay/mysql/bin/vcruntime140.dll",
+    "sha256": "69320F278D90EFAAEB67E2A1B55E5B0543883125834C812C8D9C39676E0494FC"
+  },
+  {
+    "file": "bo_chay/mysql/share/fill_help_tables.sql",
+    "sha256": "02CFA590B1289BE18817B3F969A73116E0EC88E00A0BCB40E41642C686AED7BB"
+  },
+  {
+    "file": "bo_chay/mysql/share/install_spider.sql",
+    "sha256": "FE1FD21E94986218BF1F6AC8B31C3153CEC51A7DF142DB136E3494F356D9A733"
+  },
+  {
+    "file": "bo_chay/mysql/share/maria_add_gis_sp_bootstrap.sql",
+    "sha256": "CF605021153E3E36C1D14C4DC3B18B3EE25764F4DC79F3D01962FD6717D1D6B7"
+  },
+  {
+    "file": "bo_chay/mysql/share/maria_add_gis_sp.sql",
+    "sha256": "E20A880CE27F8488C7F16F268699E0B58819E905B7482749B34FCFF817B6877D"
+  },
+  {
+    "file": "bo_chay/mysql/share/mysql_performance_tables.sql",
+    "sha256": "98E4A257EED134B507C39F5A2213F7DB127CF3B7D055CA5BEEBFB300F37F8240"
+  },
+  {
+    "file": "bo_chay/mysql/share/mysql_system_tables_data.sql",
+    "sha256": "3C6AE21BD9ACE0C2621F5DE9A81962A9E59BACB7582B8E78F9B2E31DDAFA2D79"
+  },
+  {
+    "file": "bo_chay/mysql/share/mysql_system_tables.sql",
+    "sha256": "ABA7710BFF8D91C8FEFA5C6F162251B27876BA2148ECBE2598B1EFCB2CCEE0BB"
+  },
+  {
+    "file": "bo_chay/mysql/share/mysql_test_data_timezone.sql",
+    "sha256": "A44C263853C22087D9D7688E3C24A00C1F75D35EA2D75067CB71B898DE9B9F62"
+  },
+  {
+    "file": "bo_chay/mysql/share/mysql_test_db.sql",
+    "sha256": "840D02C183C9B1031838F7A8DA088BC5368AB5B9B27BE638E6E86452FA837998"
+  },
+  {
+    "file": "bo_chay/mysql/share/english/errmsg.sys",
+    "sha256": "BDB2FE4A9DD19B6109630873CDA88B20D0EFEFCCD8CF971E54314CC0C1F05B4B"
+  },
+  {
+    "file": "bo_chay/php/libcrypto-3-x64.dll",
+    "sha256": "A0FDF3339483E30CCB65973CC6661283C264088269F7F93935C88CA0FEBF4AA4"
+  },
+  {
+    "file": "bo_chay/php/libsqlite3.dll",
+    "sha256": "3ED91FE142C59EF488CA679475F1336EA293C33EE3794448FC03DAF4089E101F"
+  },
+  {
+    "file": "bo_chay/php/libssl-3-x64.dll",
+    "sha256": "A401C9176C9EB935C1A326E41E7EF601473BC435D36EA6499A0B1D354E3BA159"
+  },
+  {
+    "file": "bo_chay/php/license.txt",
+    "sha256": "A8ED392BC7AE8D633F72FDF900B76975D9DD7E48C74D51ED95393917DD4C5C72"
+  },
+  {
+    "file": "bo_chay/php/msvcp140.dll",
+    "sha256": "7C26614E1D733892C2DEAC7E245CE115504B1D80592DD0A01B08E3E5A55F89CA"
+  },
+  {
+    "file": "bo_chay/php/php.exe",
+    "sha256": "4043721B2D6A3D0E68D13B3DAEAB0A2C842B9E054EC4098B80E1AEAB6A8456F3"
+  },
+  {
+    "file": "bo_chay/php/php8ts.dll",
+    "sha256": "80B45E119D82AC7B1EF38A8F630C1B36CCA299B2ED6BE612F2C6D9C0BD56C903"
+  },
+  {
+    "file": "bo_chay/php/readme-redist-bins.txt",
+    "sha256": "878CA254C4EDBB517C614F7234C694E828E2B1519F7858FF4AA696F28B182A29"
+  },
+  {
+    "file": "bo_chay/php/vcruntime140_1.dll",
+    "sha256": "A7146C08F89FE5B04541AB507CDB59FF7B44534D4BA3C668A426C6450A03434E"
+  },
+  {
+    "file": "bo_chay/php/vcruntime140.dll",
+    "sha256": "D1F4225DF2CD877DBF130D5668A021DCE3F94118455FF5EC952061C30AFC9CE7"
+  },
+  {
+    "file": "bo_chay/php/ext/php_fileinfo.dll",
+    "sha256": "46A7246892D1FFAEC6069DC6ACF0AB17B7304848312C434A0BCD1C07F6A9CA3A"
+  },
+  {
+    "file": "bo_chay/php/ext/php_mbstring.dll",
+    "sha256": "7C79DE6C6FB064836F1859A9D5664D7600F08678C698AFD607F1039EFACD1042"
+  },
+  {
+    "file": "bo_chay/php/ext/php_pdo_mysql.dll",
+    "sha256": "90809AD30CCC5F718B437E0F3085AAA81BE7DC087F854F352A1276EF221B5130"
+  }
+]

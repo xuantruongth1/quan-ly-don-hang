@@ -1,0 +1,10 @@
+PHP 8.2.12 Windows x64 TS: https://windows.php.net/downloads/releases/archives/
+PHP license and readme-redist-bins.txt are included inside bo_chay.zip.
+MariaDB 10.4.32 Windows x64, GPL v2: COPYING and THIRDPARTY included.
+Corresponding MariaDB source: https://archive.mariadb.org/mariadb-10.4.32/source/
+Source package: mariadb-10.4.32.tar.gz. Keep this notice and licenses when redistributing.
+PHP and MariaDB runtime files copied from the locally installed XAMPP.
+Microsoft Visual C++ runtime DLLs included app-locally for portability.
+Noto Serif: https://github.com/google/fonts/tree/main/ofl/notoserif (SIL OFL 1.1).
+See public/fonts/OFL.txt.
+This is a localhost educational package, not an Internet production server.
