@@ -5,7 +5,7 @@ Set-Location -LiteralPath $root
 if (![Environment]::Is64BitOperatingSystem) { throw 'Can Windows 10/11 64-bit.' }
 $run=Join-Path $root 'du_lieu_chay'
 New-Item -ItemType Directory -Force -Path $run | Out-Null
-$lock=$null; $dbProcess=$null; $webProcess=$null; $exitCode=0
+$lock=$null; $dbProcess=$null; $webProcess=$null; $exitCode=0; $mappedDrive=$null; $releaseDrive=$true
 function FreePort {
     $listener=[Net.Sockets.TcpListener]::new([Net.IPAddress]::Loopback,0)
     $listener.Start(); $port=$listener.LocalEndpoint.Port; $listener.Stop()
@@ -37,7 +37,7 @@ try {
         Write-Host 'Dang giai nen bo chay (chi lan dau)...'
         Expand-Archive -LiteralPath $archive -DestinationPath $root -Force
     }
-    $manifest=Get-Content -Raw -LiteralPath "$PSScriptRoot/kiem_tra.json" | ConvertFrom-Json
+    $manifest=Get-Content -Raw -LiteralPath "$setup/kiem_tra.json" | ConvertFrom-Json
     foreach($entry in $manifest){
         $path=Join-Path $root $entry.file
         if(!(Test-Path -LiteralPath $path) -or (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ne $entry.sha256){
@@ -75,15 +75,15 @@ innodb_buffer_pool_size=32M
     $dbProcess=Start-Process -FilePath "$mysql/bin/mysqld.exe" -ArgumentList @("--defaults-file=`"$ini`"",'--standalone','--console') -PassThru -WindowStyle Hidden -RedirectStandardOutput "$run/mysql.log" -RedirectStandardError "$run/mysql-loi.log"
     WaitPort $dbPort $dbProcess 45
     $env:DB_HOST='127.0.0.1'; $env:DB_PORT="$dbPort"; $env:DB_NAME='order_manager'; $env:DB_USER='root'; $env:DB_PASS=''
-    $phpArgs=@('-c',"$PSScriptRoot/php.ini",'-d',"extension_dir=$root/bo_chay/php/ext",'-d',"session.save_path=$session",'-d',"error_log=$run/php-loi.log")
-    & $php @phpArgs "$PSScriptRoot/chuan_bi.php"
+    $phpArgs=@('-c',"$setup/php.ini",'-d',"extension_dir=$root/bo_chay/php/ext",'-d',"session.save_path=$session",'-d',"error_log=$run/php-loi.log")
+    & $php @phpArgs "$setup/chuan_bi.php"
     if($LASTEXITCODE -ne 0){throw 'Kiem tra/tao du lieu that bai. Xem php-loi.log.'}
     if($TuKiemTra){
-        & $php @phpArgs "$PSScriptRoot/kiem_thu.php"
+        & $php @phpArgs "$setup/kiem_thu.php"
         if($LASTEXITCODE -ne 0){throw 'Kiem thu nghiep vu that bai.'}
     }
     $webPort=FreePort
-    $cli=@('-c',"`"$PSScriptRoot/php.ini`"",'-d',"`"extension_dir=$root/bo_chay/php/ext`"",'-d',"`"session.save_path=$session`"",'-d',"`"error_log=$run/php-loi.log`"",'-S',"127.0.0.1:$webPort",'-t',"`"$root/public`"")
+    $cli=@('-c',"`"$setup/php.ini`"",'-d',"`"extension_dir=$root/bo_chay/php/ext`"",'-d',"`"session.save_path=$session`"",'-d',"`"error_log=$run/php-loi.log`"",'-S',"127.0.0.1:$webPort",'-t',"`"$root/public`"")
     $webProcess=Start-Process -FilePath $php -ArgumentList $cli -PassThru -WindowStyle Hidden -RedirectStandardOutput "$run/web.log" -RedirectStandardError "$run/web-loi.log"
     WaitPort $webPort $webProcess 15
     $url="http://127.0.0.1:$webPort/index.php"
@@ -94,7 +94,7 @@ innodb_buffer_pool_size=32M
     Write-Host 'Tai khoan: admin / 123 ; nhanvien / 123 ; khach / 123'
     Write-Host 'Giu cua so nay trong khi demo. Bam Enter de tat web an toan.'
     if(!$KhongMoTrinhDuyet){Start-Process $url}
-    if($TuKiemTra){ & "$PSScriptRoot/kiem_tra_web.ps1" -Url $url } else { [void](Read-Host) }
+    if($TuKiemTra){ & "$setup/kiem_tra_web.ps1" -Url $url } else { [void](Read-Host) }
 } catch {
     $exitCode=1
     Write-Host ("LOI: "+$_.Exception.Message) -ForegroundColor Red
@@ -106,5 +106,6 @@ innodb_buffer_pool_size=32M
         if(!$dbProcess.WaitForExit(20000)){Write-Host 'MariaDB chua tat xong; khong di chuyen thu muc luc nay.'}
     }
     if($lock){$lock.Dispose()}
+    if($mappedDrive -and $releaseDrive){Set-Location -LiteralPath ([IO.Path]::GetTempPath()); & subst.exe $mappedDrive /D}
 }
 exit $exitCode
