@@ -1,4 +1,4 @@
-KẾT QUẢ KIỂM TRA BỘ ĐI THI — 14/12/2026
+KẾT QUẢ KIỂM TRA BỘ ĐI THI — 15/12/2026
 - PHP: kiểm tra cú pháp toàn bộ file đạt.
 - Đối chiếu số dòng toàn bộ PHP hiện có với BTL gốc: không đổi.
 - Sửa một giá trị trên cùng dòng trong giao_dien/don_hang.php:
@@ -19,5 +19,8 @@ KẾT QUẢ KIỂM TRA BỘ ĐI THI — 14/12/2026
 - Chưa kiểm tra trực tiếp trên máy trường; không cam kết vượt chính sách chặn
   EXE/CMD/PowerShell của máy trường. Yêu cầu Windows 10/11 x64 và ổ ghi được.
 - Không đổi code xử lý luồng sửa/tạo/hủy/xuất báo cáo đã học.
-- Chưa push/deploy đợt này. Mã nguồn dùng để học nên giữ đọc được,
+- Bản mã nguồn đi thi dùng để học và chấm nên giữ đọc được,
   không áp dụng làm rối/bytecode; không có tích hợp thanh toán thật.
+- Rà 65 tệp EXE/DLL: không thiếu thư viện ngoài Windows trong bộ portable.
+- Kiểm tra bảng ký tự font Noto Serif: đủ các ký tự tiếng Việt đã thử.
+- ZIP sạch ngày 15/12 đã khởi tạo, chạy kiểm tra nghiệp vụ/HTTP thành công.

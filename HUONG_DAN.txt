@@ -32,4 +32,6 @@ Cấu trúc:
 - cau_hinh.php thật không nằm trong bộ; bộ chạy truyền cấu hình qua biến môi trường.
 
 Gói này là mã nguồn bài tập để học và chấm thi, không làm rối/bytecode PHP.
-Chưa tự upload GitHub ở đợt này. Thử bộ này trên máy trường trước giờ thi nếu có thể.
+Tải bộ mới: https://github.com/xuantruongth1/quan-ly-don-hang/archive/refs/heads/main.zip
+Giải nén ZIP rồi chạy CHAY_WEB.cmd. Không cần Git nếu tải ZIP.
+Thử bộ này trên máy trường trước giờ thi nếu có thể.
