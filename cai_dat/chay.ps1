@@ -46,9 +46,20 @@ try {
     $setup=Join-Path $root 'cai_dat'
     Set-Location -LiteralPath $root
     $archive=Join-Path $root 'bo_chay.zip'
-    if(!(Test-Path "$root/bo_chay/php/php.exe")){
+    if(!(Test-Path "$run/giai_nen.ok")){
         Write-Host 'Dang giai nen bo chay (chi lan dau)...'
-        Expand-Archive -LiteralPath $archive -DestinationPath $root -Force
+        Add-Type -AssemblyName System.IO.Compression.FileSystem
+        $zip = [IO.Compression.ZipFile]::OpenRead($archive)
+        try {
+            $prefix = [IO.Path]::GetFullPath((Join-Path $root 'bo_chay')) + '\'
+            foreach ($entry in $zip.Entries) {
+                $target = [IO.Path]::GetFullPath((Join-Path $root $entry.FullName))
+                if (!$target.StartsWith($prefix,[StringComparison]::OrdinalIgnoreCase)) { throw 'Duong dan ZIP khong hop le.' }
+                if (!$entry.Name) { continue }
+                [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($target)) | Out-Null
+                [IO.Compression.ZipFileExtensions]::ExtractToFile($entry,$target,$true)
+            }
+        } finally { $zip.Dispose() }
     }
     $manifest=Get-Content -Raw -LiteralPath "$setup/kiem_tra.json" | ConvertFrom-Json
     foreach($entry in $manifest){
@@ -57,6 +68,7 @@ try {
             throw "Tep thieu/hong: $($entry.file). Hay clone/tai lai tron bo."
         }
     }
+    [IO.File]::WriteAllText("$run/giai_nen.ok","OK")
     $php=Join-Path $root 'bo_chay/php/php.exe'
     $mysql=Join-Path $root 'bo_chay/mysql'
     $data=Join-Path $run 'mysql'
